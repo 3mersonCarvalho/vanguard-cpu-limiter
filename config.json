@@ -1,0 +1,13 @@
+{
+  "Priority": "Idle",
+  "CpuCores": [0],
+  "CheckIntervalSeconds": 5,
+  "TargetGames": [
+    "LeagueClient",
+    "League of Legends"
+  ],
+  "TargetProcesses": [
+    "vgc",
+    "vgtray"
+  ]
+}
